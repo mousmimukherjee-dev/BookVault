@@ -13,7 +13,7 @@ export interface Quote {
   providedIn: 'root'
 })
 export class QuoteService {
-  private apiUrl = 'https://bookvault-api-mousumi-byaaafaee0emh6a2.swedencentral-01.azurewebsites.net/api/Quotes'; 
+  private apiUrl = 'https://bookvault-api-mousumi-2026-e2dvgaafc2hmgqg0.swedencentral-01.azurewebsites.net/api/Quotes'
 
   constructor(private http: HttpClient) {}
 

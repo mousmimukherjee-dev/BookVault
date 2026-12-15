@@ -6,7 +6,7 @@ import { Observable } from 'rxjs';
   providedIn: 'root',
 })
 export class BookService {
-  private apiURL = 'https://bookvault-api-mousumi-byaaafaee0emh6a2.swedencentral-01.azurewebsites.net/api/Books';
+  private apiURL = 'https://bookvault-api-mousumi-2026-e2dvgaafc2hmgqg0.swedencentral-01.azurewebsites.net/api/Books';
   
   constructor(private http: HttpClient) {}
 
